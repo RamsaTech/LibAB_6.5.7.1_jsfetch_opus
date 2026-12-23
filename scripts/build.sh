@@ -72,7 +72,7 @@ if [ ! -f "$INST/lib/libmp3lame.a" ]; then
         --prefix="$INST" \
         --host=mipsel-sysv \
         --disable-shared \
-        CFLAGS="$OPTFLAGS"
+        CFLAGS="$OPTFLAGS -DNDEBUG"
     make -j"$NPROC" install
 else
     echo "==> [2/9] lame already built, skipping"
